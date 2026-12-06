@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ellmos-ai/open-compute-mcp/main/assets/wappen.jpg" alt="open-compute MCP 服务器徽章" width="300">
+  <img src="https://raw.githubusercontent.com/open201miles/open-compute-mcp/main/assets/wappen.jpg" alt="open-compute MCP 服务器徽章" width="300">
 </p>
 
 # open-compute-mcp
 
-> 面向 Python 版 [open-compute MCP 服务器](https://github.com/ellmos-ai/open-compute) 的 npm 启动器。它通过本地 stdin/stdout 转发 MCP JSON-RPC。实际的屏幕捕获与输入操作需要在 MCP 客户端所在主机上具备交互式 Windows 桌面。本包不提供 Glama 或其他托管/云端桌面部署。
+> 面向 Python 版 [open-compute MCP 服务器](https://github.com/open201miles/open-compute) 的 npm 启动器。它通过本地 stdin/stdout 转发 MCP JSON-RPC。实际的屏幕捕获与输入操作需要在 MCP 客户端所在主机上具备交互式 Windows 桌面。本包不提供 Glama 或其他托管/云端桌面部署。
 
-此简短入口页替代了[前置提交 59cd953 中的长篇 README.md](https://github.com/ellmos-ai/open-compute-mcp/blob/59cd9530688b02c38b75d1926d5a1efdd1a4aa06/README.md)。修正后的详细指南已[归档于此](docs/archive/README-2026-10-12.md)，并保留了原有的章节锚点和图表。这是一份经修正的副本，而非未作修改的历史快照；原始版本仍可通过该提交链接查看。
+此简短入口页替代了[前置提交 59cd953 中的长篇 README.md](https://github.com/open201miles/open-compute-mcp/blob/59cd9530688b02c38b75d1926d5a1efdd1a4aa06/README.md)。修正后的详细指南已[归档于此](docs/archive/README-2026-10-12.md)，并保留了原有的章节锚点和图表。这是一份经修正的副本，而非未作修改的历史快照；原始版本仍可通过该提交链接查看。
 
-[![CI](https://github.com/ellmos-ai/open-compute-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/ellmos-ai/open-compute-mcp/actions/workflows/ci.yml) [![npm 版本](https://img.shields.io/npm/v/open-compute-mcp.svg)](https://www.npmjs.com/package/open-compute-mcp) [![测试：node --test](https://img.shields.io/badge/tests-48%20passed%20%7C%20100%25-brightgreen.svg)](test/) [![Node.js](https://img.shields.io/badge/node-%3E%3D18-brightgreen.svg)](https://nodejs.org/) [![许可证：MIT](https://img.shields.io/github/license/ellmos-ai/open-compute-mcp.svg)](LICENSE) [![MCP 服务器](https://img.shields.io/badge/MCP-server-blue.svg)](https://modelcontextprotocol.io) [![已验证：2026-11-08](https://img.shields.io/badge/verified-2026--11--08-blue.svg)](CHANGELOG.md) [![LLM 上下文](https://img.shields.io/badge/LLM-llms.txt-blue.svg)](llms.txt)
+[![CI](https://github.com/open201miles/open-compute-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/open-compute-mcp/actions/workflows/ci.yml) [![npm 版本](https://img.shields.io/npm/v/open-compute-mcp.svg)](https://www.npmjs.com/package/open-compute-mcp) [![测试：node --test](https://img.shields.io/badge/tests-48%20passed%20%7C%20100%25-brightgreen.svg)](test/) [![Node.js](https://img.shields.io/badge/node-%3E%3D18-brightgreen.svg)](https://nodejs.org/) [![许可证：MIT](https://img.shields.io/github/license/ellmos-ai/open-compute-mcp.svg)](LICENSE) [![MCP 服务器](https://img.shields.io/badge/MCP-server-blue.svg)](https://modelcontextprotocol.io) [![已验证：2026-11-08](https://img.shields.io/badge/verified-2026--11--08-blue.svg)](CHANGELOG.md) [![LLM 上下文](https://img.shields.io/badge/LLM-llms.txt-blue.svg)](llms.txt)
 
 [English](README.md) | [Deutsch](README_de.md) | [Español](README_es.md) | [Français](README_fr.md) | [Português](README_pt.md) | [Русский](README_ru.md) | **简体中文** | [日本語](README_ja.md) | [العربية](README_ar.md) | [हिन्दी](README_hi.md) | [বাংলা](README_bn.md)
 

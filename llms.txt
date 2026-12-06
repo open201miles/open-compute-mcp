@@ -1,6 +1,6 @@
 # open-compute-mcp
 
-`open-compute-mcp` is a Node.js npm launcher for the separate Python [open-compute MCP server](https://github.com/ellmos-ai/open-compute). It starts the configured child command and forwards MCP stdio. Real screen capture and input require an interactive Windows desktop on the MCP client's host.
+`open-compute-mcp` is a Node.js npm launcher for the separate Python [open-compute MCP server](https://github.com/open201miles/open-compute). It starts the configured child command and forwards MCP stdio. Real screen capture and input require an interactive Windows desktop on the MCP client's host.
 
 ## Install
 
@@ -20,7 +20,7 @@ Action modes, deny lists, window targeting, and signal behavior are implemented 
 
 ## Tool inventory
 
-The following 19 names match the Python project's README at commit [`762cb15042f144d31e99e5834f9508dc9769dd66`](https://github.com/ellmos-ai/open-compute/blob/762cb15042f144d31e99e5834f9508dc9769dd66/README.md). The launcher defaults to moving `master` unless `OPEN_COMPUTE_GIT_REF` is set; the running server's schemas are authoritative for its selected ref.
+The following 19 names match the Python project's README at commit [`762cb15042f144d31e99e5834f9508dc9769dd66`](https://github.com/open201miles/open-compute/blob/762cb15042f144d31e99e5834f9508dc9769dd66/README.md). The launcher defaults to moving `master` unless `OPEN_COMPUTE_GIT_REF` is set; the running server's schemas are authoritative for its selected ref.
 
 `capture`, `observe_filtered`, `capture_filtered`, `do`, `tree`, `click_name`, `invoke`, `list_windows`, `get_screen_size`, `watch_dir`, `push_status`, `rec_replay`, `signal_show`, `signal_hide`, `signal_status`, `signal_abort`, `chat`, `note_observation`, `talk`.
 
