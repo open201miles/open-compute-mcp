@@ -264,9 +264,9 @@ test("GitHub Actions CI workflow schema, concurrency, and matrix integrity", () 
 
 test("package.json repository and ecosystem urls integrity", () => {
   const pkg = readJson("package.json");
-  assert.equal(pkg.repository.url, "git+https://github.com/ellmos-ai/open-compute-mcp.git");
-  assert.equal(pkg.homepage, "https://github.com/ellmos-ai/open-compute-mcp#readme");
-  assert.equal(pkg.bugs.url, "https://github.com/ellmos-ai/open-compute-mcp/issues");
+  assert.equal(pkg.repository.url, "git+https://github.com/open201miles/open-compute-mcp.git");
+  assert.equal(pkg.homepage, "https://github.com/open201miles/open-compute-mcp#readme");
+  assert.equal(pkg.bugs.url, "https://github.com/open201miles/open-compute-mcp/issues");
   assert.ok(pkg.engines && pkg.engines.node, "package.json must define engines.node");
 });
 

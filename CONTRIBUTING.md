@@ -7,14 +7,14 @@
 <a id="english"></a>
 ## English
 
-Thanks for contributing to `open-compute-mcp`, the Node.js launcher for the separate Python [open-compute](https://github.com/ellmos-ai/open-compute) MCP server. The launcher forwards local stdio and starts a child process; it does not sandbox that child or change its permissions.
+Thanks for contributing to `open-compute-mcp`, the Node.js launcher for the separate Python [open-compute](https://github.com/open201miles/open-compute) MCP server. The launcher forwards local stdio and starts a child process; it does not sandbox that child or change its permissions.
 
 ### Development
 
 Work in a local clone of this repository. Node.js 18 or newer is required.
 
 ```sh
-git clone https://github.com/ellmos-ai/open-compute-mcp.git
+git clone https://github.com/open201miles/open-compute-mcp.git
 cd open-compute-mcp
 npm ci
 npm test
@@ -43,14 +43,14 @@ Please report vulnerabilities privately through the GitHub security advisory pag
 <a id="deutsch"></a>
 ## Deutsch
 
-Danke für Beiträge zu `open-compute-mcp`, dem Node.js-Launcher für den separaten Python-[open-compute](https://github.com/ellmos-ai/open-compute)-MCP-Server. Der Launcher leitet lokales stdio weiter und startet einen Kindprozess; er isoliert diesen Prozess nicht und ändert seine Berechtigungen nicht.
+Danke für Beiträge zu `open-compute-mcp`, dem Node.js-Launcher für den separaten Python-[open-compute](https://github.com/open201miles/open-compute)-MCP-Server. Der Launcher leitet lokales stdio weiter und startet einen Kindprozess; er isoliert diesen Prozess nicht und ändert seine Berechtigungen nicht.
 
 ### Entwicklung
 
 Arbeite in einem lokalen Klon dieses Repositorys. Erforderlich ist Node.js 18 oder neuer.
 
 ```sh
-git clone https://github.com/ellmos-ai/open-compute-mcp.git
+git clone https://github.com/open201miles/open-compute-mcp.git
 cd open-compute-mcp
 npm ci
 npm test

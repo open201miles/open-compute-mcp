@@ -71,10 +71,10 @@
   "author": "Lukas (ellmos-ai)",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ellmos-ai/open-compute-mcp.git"
+    "url": "git+https://github.com/open201miles/open-compute-mcp.git"
   },
-  "homepage": "https://github.com/ellmos-ai/open-compute-mcp#readme",
+  "homepage": "https://github.com/open201miles/open-compute-mcp#readme",
   "bugs": {
-    "url": "https://github.com/ellmos-ai/open-compute-mcp/issues"
+    "url": "https://github.com/open201miles/open-compute-mcp/issues"
   }
 }

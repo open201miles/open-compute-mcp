@@ -14,7 +14,7 @@
  *      "C:\\path\\to\\python.exe -m open_compute.mcp_server"
  *   2. OPEN_COMPUTE_PYTHON   — a python executable; run its -m open_compute.mcp_server
  *   3. uvx (default)         — launches open-compute from GitHub via uv:
- *      uvx --from "open-compute[<extras>] @ git+https://github.com/ellmos-ai/open-compute.git@<ref>" open-compute-mcp
+ *      uvx --from "open-compute[<extras>] @ git+https://github.com/open201miles/open-compute.git@<ref>" open-compute-mcp
  *      extras default "mcp,local,uia" (OPEN_COMPUTE_EXTRAS); ref defaults to the
  *      repo's default branch (set OPEN_COMPUTE_GIT_REF to pin a branch/tag/sha).
  *      The mcp extra tracks the GitHub repo, so the launcher pulls open-compute
@@ -77,7 +77,7 @@ function resolveLaunch(env = process.env) {
   const ref = rawRef !== undefined ? rawRef.trim() : "master";
   const refSuffix = ref ? `@${ref}` : "";
   // Launch open-compute from GitHub (PEP 508 "name[extras] @ git+URL").
-  const spec = `open-compute[${extras}] @ git+https://github.com/ellmos-ai/open-compute.git${refSuffix}`;
+  const spec = `open-compute[${extras}] @ git+https://github.com/open201miles/open-compute.git${refSuffix}`;
   return {
     cmd: "uvx",
     args: ["--from", spec, "open-compute-mcp"],

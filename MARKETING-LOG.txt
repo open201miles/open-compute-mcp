@@ -1,7 +1,7 @@
 ================================================================================
 ELLMOS-AI / OPEN-COMPUTE-MCP — DISCOVERABILITY & MARKETING LOG
 ================================================================================
-Repository: https://github.com/ellmos-ai/open-compute-mcp
+Repository: https://github.com/open201miles/open-compute-mcp
 Project Name: open-compute-mcp (Distribution: open-compute-mcp on npm)
 Umbrella Ecosystem: open-bricks (https://github.com/open-bricks)
 Architecture Domain: Node.js launcher for the separate Python computer-use MCP server

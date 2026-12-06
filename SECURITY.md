@@ -9,7 +9,7 @@
 
 ### Reporting a vulnerability
 
-Please report security issues privately through GitHub [Private Vulnerability Reporting](https://github.com/ellmos-ai/open-compute-mcp/security/advisories) or by email:
+Please report security issues privately through GitHub [Private Vulnerability Reporting](https://github.com/open201miles/open-compute-mcp/security/advisories) or by email:
 
 - Umbrella security contact: [security@open-bricks.org](mailto:security@open-bricks.org)
 - Security contact: [security@ellmos.ai](mailto:security@ellmos.ai)
@@ -26,7 +26,7 @@ Maintainers aim to acknowledge reports within 48 hours, provide an initial triag
 
 ### Scope and operational notes
 
-`open-compute-mcp` is a Node.js launcher for the separate Python [open-compute](https://github.com/ellmos-ai/open-compute) server. It forwards the MCP stdio streams to a child process. This transport does not filter network access.
+`open-compute-mcp` is a Node.js launcher for the separate Python [open-compute](https://github.com/open201miles/open-compute) server. It forwards the MCP stdio streams to a child process. This transport does not filter network access.
 
 - Installing the npm package contacts npm. The default `uvx` launch fetches the Python project from GitHub, and the optional interactive update notice can check npm. The Python child and the MCP client may make their own network requests.
 - The child inherits the launching process's environment and operating-system privileges. This package does not provide a sandbox, firewall, environment scrubber, or privilege drop.
@@ -43,7 +43,7 @@ Treat screen content and other external input as untrusted. Review permissions a
 
 ### Sicherheitslücke melden
 
-Bitte melde Sicherheitsprobleme vertraulich über GitHub [Private Vulnerability Reporting](https://github.com/ellmos-ai/open-compute-mcp/security/advisories) oder per E-Mail:
+Bitte melde Sicherheitsprobleme vertraulich über GitHub [Private Vulnerability Reporting](https://github.com/open201miles/open-compute-mcp/security/advisories) oder per E-Mail:
 
 - Sicherheitskontakt der Dachorganisation: [security@open-bricks.org](mailto:security@open-bricks.org)
 - Sicherheitskontakt: [security@ellmos.ai](mailto:security@ellmos.ai)
@@ -60,7 +60,7 @@ Die Maintainer bemühen sich, Meldungen innerhalb von 48 Stunden zu bestätigen,
 
 ### Umfang und Betriebshinweise
 
-`open-compute-mcp` ist ein Node.js-Launcher für den separaten Python-Server [open-compute](https://github.com/ellmos-ai/open-compute). Er leitet die MCP-stdio-Datenströme an einen Kindprozess weiter. Dieser Transport filtert keinen Netzwerkzugriff.
+`open-compute-mcp` ist ein Node.js-Launcher für den separaten Python-Server [open-compute](https://github.com/open201miles/open-compute). Er leitet die MCP-stdio-Datenströme an einen Kindprozess weiter. Dieser Transport filtert keinen Netzwerkzugriff.
 
 - Die npm-Installation kontaktiert npm. Der Standardstart mit `uvx` lädt das Python-Projekt von GitHub; der optionale Update-Hinweis im interaktiven Terminal kann npm abfragen. Der Python-Kindprozess und der MCP-Client können eigene Netzwerkanfragen stellen.
 - Der Kindprozess erbt Umgebung und Betriebssystemrechte des startenden Prozesses. Dieses Paket stellt weder Sandbox noch Firewall, Umgebungsbereinigung oder Rechteabbau bereit.
