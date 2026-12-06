@@ -31,7 +31,7 @@ test("resolveLaunch defaults to the open-compute master branch when OPEN_COMPUTE
   assert.equal(launch.cmd, "uvx");
   assert.equal(launch.how, "uvx (github)");
   assert.equal(launch.args[0], "--from");
-  assert.match(launch.args[1], /git\+https:\/\/github\.com\/ellmos-ai\/open-compute\.git@master$/);
+  assert.match(launch.args[1], /git\+https:\/\/github\.com\/open201miles\/open-compute\.git@master$/);
 });
 
 test("resolveLaunch respects custom OPEN_COMPUTE_GIT_REF override", () => {
@@ -39,7 +39,7 @@ test("resolveLaunch respects custom OPEN_COMPUTE_GIT_REF override", () => {
   const launch = resolveLaunch({ OPEN_COMPUTE_GIT_REF: "main" });
 
   assert.equal(launch.cmd, "uvx");
-  assert.match(launch.args[1], /git\+https:\/\/github\.com\/ellmos-ai\/open-compute\.git@main$/);
+  assert.match(launch.args[1], /git\+https:\/\/github\.com\/open201miles\/open-compute\.git@main$/);
 });
 
 
