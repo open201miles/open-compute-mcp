@@ -9,11 +9,10 @@
 
 ### Reporting a vulnerability
 
-Please report security issues privately through GitHub [Private Vulnerability Reporting](https://github.com/open201miles/open-compute-mcp/security/advisories) or by email:
+Please report security issues privately through GitHub [Private Vulnerability Reporting](https://github.com/open201miles/open-compute-mcp/security/advisories/new).
 
-- Umbrella security contact: [security@open-bricks.org](mailto:security@open-bricks.org)
-- Security contact: [security@ellmos.ai](mailto:security@ellmos.ai)
-- Maintainers: [lukas@open-bricks.org](mailto:lukas@open-bricks.org), [lukas@ellmos.ai](mailto:lukas@ellmos.ai), [support@lukasgeiger.com](mailto:support@lukasgeiger.com)
+- **Fallback if the link above shows no reporting form** (private reporting is not enabled for this repository): open a [detail-free security contact request](https://github.com/open201miles/open-compute-mcp/issues/new?title=Security%20contact%20request) that contains only the words "Security contact request" - no vulnerability details, logs, paths or data. A maintainer will then arrange a private channel.
+- There is currently no monitored security mailbox; please do not report by e-mail and never put vulnerability details into a public issue.
 
 Maintainers aim to acknowledge reports within 48 hours, provide an initial triage within 5 business days, and deliver a fix or mitigation within 30 calendar days for confirmed vulnerabilities before public disclosure. These are maintainer response targets; they are not runtime guarantees or a certification.
 
@@ -43,11 +42,10 @@ Treat screen content and other external input as untrusted. Review permissions a
 
 ### Sicherheitslücke melden
 
-Bitte melde Sicherheitsprobleme vertraulich über GitHub [Private Vulnerability Reporting](https://github.com/open201miles/open-compute-mcp/security/advisories) oder per E-Mail:
+Bitte melde Sicherheitsprobleme vertraulich über GitHub [Private Vulnerability Reporting](https://github.com/open201miles/open-compute-mcp/security/advisories/new).
 
-- Sicherheitskontakt der Dachorganisation: [security@open-bricks.org](mailto:security@open-bricks.org)
-- Sicherheitskontakt: [security@ellmos.ai](mailto:security@ellmos.ai)
-- Maintainer: [lukas@open-bricks.org](mailto:lukas@open-bricks.org), [lukas@ellmos.ai](mailto:lukas@ellmos.ai), [support@lukasgeiger.com](mailto:support@lukasgeiger.com)
+- **Ausweichweg, falls der Link oben kein Meldeformular zeigt** (private Meldungen sind für dieses Repository nicht aktiviert): eine [detailfreie Sicherheitskontakt-Anfrage](https://github.com/open201miles/open-compute-mcp/issues/new?title=Security%20contact%20request) eröffnen, die nur die Worte „Security contact request“ enthält - keine Schwachstellendetails, Logs, Pfade oder Daten. Ein Maintainer vereinbart dann einen vertraulichen Kanal.
+- Derzeit gibt es kein überwachtes Postfach für Sicherheitsmeldungen; bitte nicht per E-Mail melden und niemals Schwachstellendetails in ein öffentliches Issue schreiben.
 
 Die Maintainer bemühen sich, Meldungen innerhalb von 48 Stunden zu bestätigen, innerhalb von 5 Werktagen eine erste Triage vorzunehmen und bei bestätigten Sicherheitslücken vor einer öffentlichen Bekanntgabe innerhalb von 30 Kalendertagen eine Korrektur oder Schutzmaßnahme bereitzustellen. Das sind Reaktionsziele der Maintainer, keine Laufzeitgarantie oder Zertifizierung.
 

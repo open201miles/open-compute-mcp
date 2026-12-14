@@ -36,7 +36,7 @@ The project is provided under the MIT license. Whether statutory rules such as s
 
 ### Security reports
 
-Please report vulnerabilities privately through the GitHub security advisory page or the contacts listed in [SECURITY.md](SECURITY.md). The response targets in that policy are maintainer commitments, not runtime behavior.
+Please report vulnerabilities privately through GitHub Private Vulnerability Reporting; if that form is unavailable, follow the detail-free fallback in [SECURITY.md](SECURITY.md) (there is no monitored security mailbox). The response targets in that policy are maintainer commitments, not runtime behavior.
 
 ---
 
@@ -72,4 +72,4 @@ Das Projekt steht unter der MIT-Lizenz. Ob gesetzliche Vorschriften wie § 521 B
 
 ### Sicherheitsmeldungen
 
-Bitte melde Sicherheitslücken vertraulich über die GitHub-Sicherheitsmeldungen oder die Kontakte in [SECURITY.md](SECURITY.md). Die dort genannten Reaktionsziele sind Zusagen der Maintainer, keine Laufzeiteigenschaften.
+Bitte melde Sicherheitslücken vertraulich über GitHub Private Vulnerability Reporting; ist das Formular nicht verfügbar, gilt der detailfreie Ausweichweg in [SECURITY.md](SECURITY.md) (es gibt kein überwachtes Sicherheitspostfach). Die dort genannten Reaktionsziele sind Zusagen der Maintainer, keine Laufzeiteigenschaften.

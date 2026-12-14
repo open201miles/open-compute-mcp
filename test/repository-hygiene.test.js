@@ -219,7 +219,8 @@ test("security policy provides bilingual private reporting routes", () => {
   assert.match(sec, /## English/);
   assert.match(sec, /## Deutsch/);
   assert.match(sec, /Private Vulnerability Reporting/);
-  assert.match(sec, /security@ellmos\.ai/);
+  assert.doesNotMatch(sec, /security@ellmos\.ai/);
+  assert.match(sec, /title=Security%20contact%20request/);
 });
 
 test("plain-text selected dependency license inventory integrity", () => {

@@ -156,9 +156,11 @@ test("bilingual security policy presence and contact integrity", () => {
   assert.match(sec, /# Security Policy \/ Sicherheitsrichtlinie/, "SECURITY.md must have bilingual header");
   assert.match(sec, /## English/, "SECURITY.md must contain English section");
   assert.match(sec, /## Deutsch/, "SECURITY.md must contain German section");
-  assert.match(sec, /security@open-bricks\.org/, "SECURITY.md must contain security@open-bricks.org");
-  assert.match(sec, /security@ellmos\.ai/, "SECURITY.md must contain security@ellmos.ai");
-  assert.match(sec, /support@lukasgeiger\.com/, "SECURITY.md must contain support@lukasgeiger.com");
+  assert.match(sec, /security\/advisories\/new/, "SECURITY.md must link GitHub Private Vulnerability Reporting");
+  assert.equal(sec.split("title=Security%20contact%20request").length - 1, 2, "SECURITY.md must carry the detail-free fallback in EN and DE");
+  for (const dead of ["security@open-bricks.org", "security@ellmos.ai", "support@lukasgeiger.com", "lukas@open-bricks.org", "lukas@ellmos.ai"]) {
+    assert.ok(!sec.includes(dead), `SECURITY.md must not name the undeliverable address ${dead}`);
+  }
   assert.match(sec, /### Reporting a vulnerability/);
   assert.match(sec, /### Sicherheitslücke melden/);
 });
