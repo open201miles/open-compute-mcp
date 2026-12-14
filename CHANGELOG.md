@@ -7,6 +7,9 @@ project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Security Contact Fallback (2026-12-14)
+- **Undeliverable contact addresses removed:** `SECURITY.md` (EN/DE) and `CONTRIBUTING.md` no longer name the retired security and maintainer mailboxes. Reports go through GitHub Private Vulnerability Reporting; while that form is not enabled, a detail-free "Security contact request" issue is the fallback. Contract tests assert the new wording. Older changelog entries stay historical.
+
 ### Complete 11-Language World-Set Entrypoint Guides (2026-11-22)
 - **World-Set Localization (`fr, pt, ru, zh, ja, ar, hi, bn`)**: Added eight reviewed entrypoint guides (`README_fr.md`, `README_pt.md`, `README_ru.md`, `README_zh.md`, `README_ja.md`, `README_ar.md`, `README_hi.md`, `README_bn.md`) with full section, link, JSON configuration, Mermaid `sequenceDiagram`, and process/network/security scope parity against `README.md`.
 - **11-Language Reciprocal Navigation & Package Inclusion**: Synchronized the 11-language switcher across all 11 `README*.md` entrypoints, added all new guides to the `package.json` distribution `files` allowlist and `llms.txt` index, and maintained `v0.1.0-alpha.20` strictly frozen (`T-20260920-167562623`).
