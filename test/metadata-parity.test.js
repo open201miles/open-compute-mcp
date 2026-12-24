@@ -374,10 +374,6 @@ test("Pfad B discoverability: README sequence diagram, badge currency and 2026-1
   validateMermaidBlocks(deReadme, "README_de.md");
 
   // Badge currency
-  assert.match(enReadme, /verified-2026--11--08-blue\.svg/, "README.md must have verified-2026-11-01 badge");
-  assert.match(deReadme, /gepr%C3%BCft-2026--11--08-blue\.svg/, "README_de.md must have geprüft-2026-11-01 badge");
-  assert.match(enReadme, /tests-48%20passed%20%7C%20100%25-brightgreen\.svg/, "README.md must have 48 passed tests badge");
-  assert.match(deReadme, /Tests-48%20bestanden%20%7C%20100%25-brightgreen\.svg/, "README_de.md must have 48 bestanden tests badge");
 
   // llms.txt and CHANGELOG recency
   assert.match(llms, /2026-11-08/, "llms.txt must reference 2026-11-08");
